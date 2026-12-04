@@ -27,7 +27,7 @@ const technologies = [
     id:4,
     name:"HTTP/3",
     category:"Transport protocol",
-    description:"uRns over QUIC and UDP to reduce connection setup latency and prevent head-of-line blocking across streams.",
+    description:"Runs over QUIC and UDP to reduce connection setup latency and prevent head-of-line blocking across streams.",
 
   },
 ];
